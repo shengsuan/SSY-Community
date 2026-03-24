@@ -139,7 +139,7 @@
 
 <p align="center">
     <picture>
-        <source media="(prefers-color-scheme: light)" srcset="">
-        <img src="" alt="qrc" width="500">
+        <source media="(prefers-color-scheme: light)" srcset="https://github.com/shengsuan/SSY-Community/blob/main/assets/qrc.png">
+        <img src="https://github.com/shengsuan/SSY-Community/blob/main/assets/qrc.png" alt="qrc" width="400">
     </picture>
 </p>
